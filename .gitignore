@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/ModernIT-WEPAPI-Task/.vs/ModernIT-WEPAPI-Task
+/ModernIT-WEPAPI-Task/.vs/ProjectEvaluation
+/ModernIT-WEPAPI-Task/obj
+/ModernIT-WEPAPI-Task/bin
+

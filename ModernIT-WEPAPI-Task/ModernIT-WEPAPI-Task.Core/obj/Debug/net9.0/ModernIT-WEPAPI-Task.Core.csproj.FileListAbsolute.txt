@@ -1,0 +1,13 @@
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\obj\Debug\net9.0\ModernIT-WEPAPI-Task.Core.csproj.AssemblyReference.cache
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\obj\Debug\net9.0\ModernIT-WEPAPI-Task.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\obj\Debug\net9.0\ModernIT-WEPAPI-Task.Core.AssemblyInfoInputs.cache
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\obj\Debug\net9.0\ModernIT-WEPAPI-Task.Core.AssemblyInfo.cs
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\obj\Debug\net9.0\ModernIT-WEPAPI-Task.Core.csproj.CoreCompileInputs.cache
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\bin\Debug\net9.0\ModernIT-WEPAPI-Task.Core.deps.json
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\bin\Debug\net9.0\ModernIT-WEPAPI-Task.Core.dll
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\bin\Debug\net9.0\ModernIT-WEPAPI-Task.Core.pdb
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\obj\Debug\net9.0\ModernIT-WEPAPI-Task.Core.dll
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\obj\Debug\net9.0\refint\ModernIT-WEPAPI-Task.Core.dll
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\obj\Debug\net9.0\ModernIT-WEPAPI-Task.Core.pdb
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\obj\Debug\net9.0\ref\ModernIT-WEPAPI-Task.Core.dll
+D:\Private Apps\ModernIT-TASK\ModernIT-WEPAPI-Task\ModernIT-WEPAPI-Task.Core\obj\Debug\net9.0\ModernIT-WEPAPI-Task.Core.sourcelink.json
